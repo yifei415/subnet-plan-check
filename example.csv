@@ -1,0 +1,5 @@
+domain,name,cidr
+office,staff,192.0.2.0/25
+office,guest,192.0.2.64/26
+lab,isolated,192.0.2.0/25
+office,sensors,2001:db8:1::/64
